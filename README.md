@@ -1,6 +1,6 @@
 ### Hi, I'm simply chris 👋
 
-**Staff Engineer · Agentic AI, Dev & Audio Tools**
+**Staff Engineer · Agentic AI, DevX & Audio Tools**
 
 I spent seventeen years shipping at Google, from draggable directions on Maps to AI-powered code review. Now I'm at Mistral AI, building the agentic harnesses that let AI products scale.
 
