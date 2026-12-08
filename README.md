@@ -27,4 +27,3 @@ The aim is to push what Rust can do for audio: low-latency DSP, plugin-grade too
 [simplychris.ai](https://simplychris.ai) ·
 [simply.audio](https://simply.audio) ·
 [LinkedIn](https://linkedin.com/in/chris-poucet) ·
-[Book a call](https://cal.com/simply-chris-rl/30min)
